@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    2.2292,
+    2.1703,
+    2.1936
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "Professional fashion editorial photograph for an independent European clothing boutique, an adult female fashion model wearing a long elegant camel-colored wool coat, black tailored trousers, cream knit sweater and black leather ankle boots, walking through a beautiful European city street in winter, soft overcast natural lighting, premium minimalist fashion campaign aesthetic, full-body composition, realistic textile textures, elegant styling, no logos, no text, vertical editorial composition",
+    "seed": 7,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 364021,
+      "sha256": "03338e0907a719544b4a5fd4f199edc72b3321fc35d81c5da31e1f02ac436800"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 364021,
+      "sha256": "03338e0907a719544b4a5fd4f199edc72b3321fc35d81c5da31e1f02ac436800"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 364021,
+      "sha256": "03338e0907a719544b4a5fd4f199edc72b3321fc35d81c5da31e1f02ac436800"
+    }
+  ],
+  "status": "completed"
+}

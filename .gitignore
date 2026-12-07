@@ -1,0 +1,13 @@
+# credentials and secrets
+.env
+.env.*
+!.env.example
+**/.env
+*.pem
+*.key
+# local Python and notebooks
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# generated intermediate files
+.DS_Store
